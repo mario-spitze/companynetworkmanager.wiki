@@ -11,7 +11,7 @@ Article
 Equipment
 > are single instances of a model. Every equipment instance can be a touchable thing, identified by a SN and/or a inventory number.
 
-To have a better performance and not the maximum possible amount of data, some equipment's not have a singe line per peace in the database. The article will have a flag to manage the possible logical path.
+To have a better performance and not the maximum possible amount of data, some equipment's not have a singe line per peace in the database. The BulkArticle are managed in an extra table.
 
 Customer
 > can be a internal or external user with will get a peace of Hardware.
