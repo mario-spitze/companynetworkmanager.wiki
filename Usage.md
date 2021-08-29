@@ -8,7 +8,7 @@ Hardware classes are categories of hardware like screens, keyboards or notebooks
 
 Articles are more or less individual models or instances of hardware classes like screen "Dell UltraSharp 24" or keyboard "CHERRY KC 1000". More or less individual mean there are 2 types:
 
-a. _BulkArticles_ with a stock on hand inside the entry and a connection per handover. This objects are located in the _BulkArticles_ table.
+a. _BulkArticle_ with a stock on hand inside the entry and a connection per handover. This objects are located in the _BulkArticle_ table.
 
 b. individual articles/_Equipment_ to not have a stock count and can't be connected by a handover. They are like a pattern or product description.
 
